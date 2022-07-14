@@ -1,1 +1,1 @@
-Welcome to the tem-scripting-package wiki!
+Welcome to the pyTEM wiki!
